@@ -4,7 +4,7 @@
 
 ## 플레이
 
-https://choiyeongseo-art.github.io/noise-bus1003/
+https://choiyeongseo-art.github.io/noise_game/
 
 - 1챕터 15씬과 선택지, 주파수에 따른 엔딩
 - 제공된 프로필 사진과 웹용 3D 녹스 모델
